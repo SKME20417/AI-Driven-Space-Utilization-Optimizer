@@ -1,0 +1,37 @@
+space_id,space_name,space_type,floor,zone,capacity,timestamp,occupancy,temperature_c,co2_ppm
+S1,Meeting Room A,Meeting Room,3,West,10,2025-12-01T09:00:00,2,22.4,480
+S2,Meeting Room B,Meeting Room,3,East,8,2025-12-01T09:00:00,2,22.5,480
+S3,Open Workspace 1,Open Office,4,North,40,2025-12-01T09:00:00,12,22.6,630
+S4,Open Workspace 2,Open Office,4,South,35,2025-12-01T09:00:00,10,22.6,600
+S5,Cafeteria,Cafeteria,2,Central,60,2025-12-01T09:00:00,6,22.2,540
+S6,Training Room,Training,5,East,25,2025-12-01T09:00:00,2,22.2,480
+S1,Meeting Room A,Meeting Room,3,West,10,2025-12-01T10:00:00,9,23.8,585
+S2,Meeting Room B,Meeting Room,3,East,8,2025-12-01T10:00:00,7,23.8,555
+S3,Open Workspace 1,Open Office,4,North,40,2025-12-01T10:00:00,28,23.4,870
+S4,Open Workspace 2,Open Office,4,South,35,2025-12-01T10:00:00,24,23.4,810
+S5,Cafeteria,Cafeteria,2,Central,60,2025-12-01T10:00:00,6,22.2,540
+S6,Training Room,Training,5,East,25,2025-12-01T10:00:00,15,23.2,675
+S1,Meeting Room A,Meeting Room,3,West,10,2025-12-01T11:00:00,9,23.8,585
+S2,Meeting Room B,Meeting Room,3,East,8,2025-12-01T11:00:00,7,23.8,555
+S3,Open Workspace 1,Open Office,4,North,40,2025-12-01T11:00:00,28,23.4,870
+S4,Open Workspace 2,Open Office,4,South,35,2025-12-01T11:00:00,24,23.4,810
+S5,Cafeteria,Cafeteria,2,Central,60,2025-12-01T11:00:00,48,23.6,1170
+S6,Training Room,Training,5,East,25,2025-12-01T11:00:00,15,23.2,675
+S1,Meeting Room A,Meeting Room,3,West,10,2025-12-01T12:00:00,9,23.8,585
+S2,Meeting Room B,Meeting Room,3,East,8,2025-12-01T12:00:00,7,23.8,555
+S3,Open Workspace 1,Open Office,4,North,40,2025-12-01T12:00:00,28,23.4,870
+S4,Open Workspace 2,Open Office,4,South,35,2025-12-01T12:00:00,24,23.4,810
+S5,Cafeteria,Cafeteria,2,Central,60,2025-12-01T12:00:00,48,23.6,1170
+S6,Training Room,Training,5,East,25,2025-12-01T12:00:00,15,23.2,675
+S1,Meeting Room A,Meeting Room,3,West,10,2025-12-01T13:00:00,9,23.8,585
+S2,Meeting Room B,Meeting Room,3,East,8,2025-12-01T13:00:00,7,23.8,555
+S3,Open Workspace 1,Open Office,4,North,40,2025-12-01T13:00:00,28,23.4,870
+S4,Open Workspace 2,Open Office,4,South,35,2025-12-01T13:00:00,24,23.4,810
+S5,Cafeteria,Cafeteria,2,Central,60,2025-12-01T13:00:00,48,23.6,1170
+S6,Training Room,Training,5,East,25,2025-12-01T13:00:00,15,23.2,675
+S1,Meeting Room A,Meeting Room,3,West,10,2025-12-01T14:00:00,2,22.4,480
+S2,Meeting Room B,Meeting Room,3,East,8,2025-12-01T14:00:00,2,22.5,480
+S3,Open Workspace 1,Open Office,4,North,40,2025-12-01T14:00:00,12,22.6,630
+S4,Open Workspace 2,Open Office,4,South,35,2025-12-01T14:00:00,10,22.6,600
+S5,Cafeteria,Cafeteria,2,Central,60,2025-12-01T14:00:00,6,22.2,540
+S6,Training Room,Training,5,East,25,2025-12-01T14:00:00,2,22.2,480

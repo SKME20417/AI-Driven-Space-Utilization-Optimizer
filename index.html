@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AI-Driven Space Utilization Optimizer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Chart.js for visualizations (client-side only) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="app-header">
+      <div class="header-left">
+        <div class="logo-mark">EXL</div>
+        <div class="header-text">
+          <h1>AI-Driven Space Utilization Optimizer</h1>
+          <p>Real-time, AI-assisted insights for smarter, safer, adaptive workplaces</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <span class="badge">Prototype</span>
+      </div>
+    </header>
+
+    <main class="app-main">
+      <!-- Sidebar: Data controls -->
+      <aside class="sidebar">
+        <h2>Data Input</h2>
+        <p class="sidebar-subtitle">
+          Use either real facility data (CSV upload) or the built-in sample dataset.
+        </p>
+
+        <div class="control-block">
+          <h3>1. Upload CSV</h3>
+          <p class="help-text">
+            Expected columns:<br />
+            <code>
+              space_id, space_name, space_type, floor, zone, capacity, timestamp, occupancy, temperature_c, co2_ppm
+            </code>
+          </p>
+          <input type="file" id="fileInput" accept=".csv" />
+          <button id="uploadButton" class="btn btn-secondary">
+            Use Uploaded Data
+          </button>
+        </div>
+
+        <div class="control-block">
+          <h3>2. Load Sample Data</h3>
+          <p class="help-text">
+            Use a realistic sample dataset simulating office, meeting rooms, cafeteria and training room usage.
+          </p>
+          <button id="sampleButton" class="btn btn-primary">
+            Load Sample Data
+          </button>
+        </div>
+
+        <div class="control-block">
+          <h3>AI / Analytics Modes (Concept)</h3>
+          <ul class="mode-list">
+            <li>Utilization &amp; crowding analysis</li>
+            <li>Smart scheduling signals (peak hours)</li>
+            <li>Energy-aware HVAC &amp; lighting orchestration</li>
+            <li>Cleaning &amp; maintenance prioritization</li>
+            <li>Emergency response readiness &amp; evacuation planning</li>
+            <li>Space planning &amp; hybrid-work forecasting</li>
+          </ul>
+          <p class="help-text">
+            This UI is designed so that advanced ML models
+            (clustering, forecasting, anomaly detection, computer vision streams)
+            can be plugged into the current analytics layer.
+          </p>
+        </div>
+      </aside>
+
+      <!-- Main content: KPIs, charts, AI insights -->
+      <section class="content">
+        <!-- KPIs -->
+        <section class="kpi-section">
+          <div class="kpi-card">
+            <h3>Overall Utilization</h3>
+            <p class="kpi-value" id="kpi-utilization">--</p>
+            <p class="kpi-label">Average occupancy vs capacity</p>
+          </div>
+          <div class="kpi-card">
+            <h3>Avg Occupancy</h3>
+            <p class="kpi-value" id="kpi-avg-occupancy">--</p>
+            <p class="kpi-label">People per time slot</p>
+          </div>
+          <div class="kpi-card">
+            <h3>Underutilized Spaces</h3>
+            <p class="kpi-value" id="kpi-underutilized">--</p>
+            <p class="kpi-label">&lt; 30% average utilization</p>
+          </div>
+          <div class="kpi-card">
+            <h3>Overcrowded Spaces</h3>
+            <p class="kpi-value" id="kpi-overcrowded">--</p>
+            <p class="kpi-label">&gt; 90% average utilization</p>
+          </div>
+          <div class="kpi-card">
+            <h3>Energy Idle Time</h3>
+            <p class="kpi-value" id="kpi-energy-waste">--</p>
+            <p class="kpi-label">Time with zero occupancy</p>
+          </div>
+        </section>
+
+        <!-- Charts -->
+        <section class="charts-section">
+          <div class="chart-card">
+            <h3>Utilization by Space (%)</h3>
+            <p class="chart-subtitle">
+              Highlights underutilized and overcrowded areas based on historical usage.
+            </p>
+            <canvas id="spaceUtilChart"></canvas>
+          </div>
+
+          <div class="chart-card">
+            <h3>Hourly Occupancy Trend</h3>
+            <p class="chart-subtitle">
+              Identifies peak usage windows for smart scheduling, crowd control and emergency readiness.
+            </p>
+            <canvas id="hourlyTrendChart"></canvas>
+          </div>
+        </section>
+
+        <!-- AI Insights -->
+        <section class="insights-section">
+          <h2>AI Insights &amp; Recommendations</h2>
+          <div id="insights-container" class="insights-container">
+            <p class="placeholder">
+              Load data to generate AI-style insights on utilization, layout optimization,
+              energy savings, cleaning, scheduling, and emergency response planning.
+            </p>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      <span>EXL-style theme · AI-Driven Space Utilization Optimizer · Frontend prototype for Vercel</span>
+    </footer>
+  </div>
+
+  <!-- App logic -->
+  <script src="script.js"></script>
+</body>
+</html>
